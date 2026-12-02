@@ -10,5 +10,9 @@
     "WR_NPC_Dog_Chase": {
         "version": "1.2.0",
         "changes": "Hidden spawn: dogs chase an NPC past your players. Live settings menu (/dognpcmenu), MLO and no-spawn zone blocking"
+    },
+    "WR_Police_NPC_Chase": {
+        "version": "1.2.0",
+        "changes": "Server-wide chases (max 1-5 at once), live settings menu (/chasecarmenu), suspect and police car pickers, random suspect car looks, main roads only, MLO and zone blocking, escape point or flee mode"
     }
 }
