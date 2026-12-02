@@ -8,7 +8,7 @@
         "changes": "First beta release"
     },
     "WR_NPC_Dog_Chase": {
-        "version": "1.1.0",
+        "version": "1.2.0",
         "changes": "Hidden spawn: dogs chase an NPC past your players. Live settings menu (/dognpcmenu), MLO and no-spawn zone blocking"
     }
 }
